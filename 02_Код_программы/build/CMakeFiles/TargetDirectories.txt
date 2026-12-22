@@ -1,0 +1,4 @@
+D:/AI/02_Проекты_и_Разработка/AzipodGuard_CPP/dev_source/build/CMakeFiles/svg_core.dir
+D:/AI/02_Проекты_и_Разработка/AzipodGuard_CPP/dev_source/build/CMakeFiles/AzipodGuard.dir
+D:/AI/02_Проекты_и_Разработка/AzipodGuard_CPP/dev_source/build/CMakeFiles/edit_cache.dir
+D:/AI/02_Проекты_и_Разработка/AzipodGuard_CPP/dev_source/build/CMakeFiles/rebuild_cache.dir
